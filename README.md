@@ -1,7 +1,7 @@
 # LocalChatApp
 
 A Qt-based local chat application demonstrating inter-window communication using Qt's signal-slot system.
-
+![Radar Panel](src/img.png)
 ## Project Overview
 
 LocalChatApp is a desktop application built with Qt6 that implements a two-window chat system. The application demonstrates real-time bidirectional communication between two independent windows using Qt's signal-slot mechanism.

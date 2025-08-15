@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Local Chat Application</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QLabel" name="titleLabel">
+      <property name="text">
+       <string>Local Chat Application</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+      <property name="styleSheet">
+       <string>font-size: 18px; font-weight: bold; margin: 20px;</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QPushButton" name="openChatButton">
+      <property name="text">
+       <string>Open Chat Window</string>
+      </property>
+      <property name="styleSheet">
+       <string>QPushButton { 
+         padding: 10px; 
+         font-size: 14px; 
+         background-color: #4CAF50; 
+         color: white; 
+         border: none; 
+         border-radius: 5px; 
+       }
+       QPushButton:hover { 
+         background-color: #45a049; 
+       }</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QTextEdit" name="logDisplay">
+      <property name="readOnly">
+       <bool>true</bool>
+      </property>
+      <property name="placeholderText">
+       <string>Chat messages will appear here...</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="mainMessageLayout">
+      <item>
+       <widget class="QLineEdit" name="mainMessageInput">
+        <property name="placeholderText">
+         <string>Type your message as Main User...</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="mainSendButton">
+        <property name="text">
+         <string>Send</string>
+        </property>
+        <property name="styleSheet">
+         <string>QPushButton { 
+           padding: 8px 15px; 
+           font-size: 12px; 
+           background-color: #2196F3; 
+           color: white; 
+           border: none; 
+           border-radius: 4px; 
+         }
+         QPushButton:hover { 
+           background-color: #1976D2; 
+         }</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QLabel" name="mainStatusLabel">
+      <property name="text">
+       <string>Ready to chat</string>
+      </property>
+      <property name="styleSheet">
+       <string>color: gray; font-size: 10px;</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>21</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
